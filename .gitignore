@@ -1,0 +1,9 @@
+# Compiled executables
+hello
+hello.exe
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
